@@ -57,7 +57,7 @@ Maintained by the team behind [AnonymFlow](https://www.anonymflow.com) and [VPNS
 
 - **uBlock Origin**: Settings, Privacy, "Prevent WebRTC from leaking local IP addresses" ([wiki](https://github.com/gorhill/uBlock/wiki/Prevent-WebRTC-from-leaking-local-IP-address)).
 - **Disable WebRTC** ([Firefox Add-ons](https://addons.mozilla.org/firefox/addon/happy-bonobo-disable-webrtc/)): single-purpose toggle for `media.peerconnection.enabled`.
-- **VPN Leak Guard** ([Chrome Web Store](https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn)) **(ours)**: one-click IP, WebRTC and DNS check, sets Chrome's `webRTCIPHandlingPolicy` to block non-proxied UDP. Free, no account.
+- **VPN Leak Guard** ([Chrome Web Store](https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn)) **(ours)**: one-click IP, WebRTC and DNS check, sets Chrome's `webRTCIPHandlingPolicy` to block non-proxied UDP. Free, no account. **Pro, 4.99 EUR/month** on [pay.hostpilote.com](https://pay.hostpilote.com/vpn-leak-guard?src=gh-awvl-pro) adds continuous background VPN drop alerts with a desktop notification when your public IP falls back to your home IP; open source at [github.com/ricco020/vpn-leak-guard](https://github.com/ricco020/vpn-leak-guard), hosted test page [ricco020.github.io/vpn-leak-guard](https://ricco020.github.io/vpn-leak-guard/).
 - Firefox without an extension: `about:config`, `media.peerconnection.enabled = false`.
 
 ## Known browser pitfalls
